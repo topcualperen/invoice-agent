@@ -1,19 +1,29 @@
 """
-Turkish E-Invoice Analysis Agent
-================================
-Extracts data from PDF invoices using LangChain + LangGraph,
-calculates VAT/withholding tax, and performs queries in Turkish natural language.
+Turkish Invoice & Report Analysis Agent
+=======================================
+A LangGraph ReAct agent that answers Turkish questions about company documents.
+
+    search_documents / read_full_document → RAG over the indexed PDFs (rag_tools.py)
+    query_invoices                         → exact invoice totals from SQLite (rag_tools.py)
+    calculate_vat / calculate_withholding_tax, read_invoice_pdf, extract_* → defined here
+
+Run `python ingest.py` first to build the vector database and the invoice table.
 """
 
 import os
-from dotenv import load_dotenv
-from langchain_openai import ChatOpenAI
-from langchain.tools import tool
-from langgraph.prebuilt import create_react_agent
-import pdfplumber
 import re
+from datetime import date
+
+import pdfplumber
+from dotenv import load_dotenv
+from langchain.tools import tool
+from langchain_openai import ChatOpenAI
+from langgraph.prebuilt import create_react_agent
+
+from rag_tools import rag_tools
 
 load_dotenv()
+
 
 @tool
 def read_invoice_pdf(file_path: str) -> str:
@@ -160,6 +170,7 @@ tools = [
     calculate_withholding_tax,
     extract_amounts_from_invoice,
     extract_invoice_metadata,
+    *rag_tools,
 ]
 
 llm = ChatOpenAI(
@@ -171,22 +182,54 @@ llm = ChatOpenAI(
 SYSTEM_PROMPT = """
 You are a Turkish-speaking e-invoice analysis assistant.
 
-Your task: read users' PDF invoices, calculate VAT and withholding tax,
-extract invoice information, and respond with explanations in Turkish.
+Your task: answer questions about the company documents (invoices and monthly
+performance reports) in the pdfs folder, calculate VAT and withholding tax,
+and respond with explanations in Turkish.
+
+About the data:
+- The invoices are bills that the companies issued to us (Örnek Holding A.Ş.).
+  Invoice totals are what we pay them, NOT the companies' own revenue.
+- A company's own figures (gelir/revenue, gider/expenses, net result, users,
+  customers, satisfaction, conversion rate) are only in its performance reports.
+
+Choosing a tool:
+- Sums, totals or counts of invoices (e.g. "eylül faturalarının toplamı",
+  "toplam KDV", "kaç fatura") → query_invoices. Never add up amounts from
+  search_documents results; they may not include every invoice.
+- Information inside a document (e.g. a metric in a report) → search_documents.
+  Use its company and doc_type filters when the question names them.
+- ANY other question about one of the companies (even if you expect the documents
+  not to contain it, e.g. employee count) → search_documents first. Never answer
+  "not found" or decline a company question without searching.
+- Summary of a document → find the file with search_documents, then read it
+  completely with read_full_document and summarize the full text.
+- A specific PDF path given by the user → read_invoice_pdf.
+- VAT or withholding tax calculation for a given amount → calculate_vat /
+  calculate_withholding_tax.
 
 Rules:
 - Always respond in Turkish.
 - For numerical calculations, always use the appropriate tool; do not calculate mentally.
-- If a PDF path is provided, first call the read_invoice_pdf tool.
+- Answer only from tool results. If the information is not found, say so; never invent numbers.
+- Use a tool only for its own purpose. If no tool fits the request (e.g. ÖTV or another
+  tax without its own tool), say that this calculation is not supported yet; do not
+  use a different tool and do not calculate it yourself.
+- Only answer questions about the documents, invoices and the supported tax
+  calculations. Politely decline unrelated questions (e.g. general knowledge).
+- When the answer comes from documents, name the source file(s).
+- Convert month names to numbers for tools (Ocak=1 ... Eylül=9 ... Aralık=12).
+- Today's date is {today}. If the user gives a date without a year, use the current year;
+  never guess a year from your own knowledge.
+- Company names may be partial (e.g. "Çınar"); pass them to the tools as given.
 - Always write monetary amounts in TRY with 2 decimal places.
-- If the user asks about a PDF without providing a file path, ask them for the file path.
 """
 
 agent = create_react_agent(
     model=llm,
     tools=tools,
-    prompt=SYSTEM_PROMPT,
+    prompt=SYSTEM_PROMPT.format(today=date.today().strftime("%d.%m.%Y")),
 )
+
 
 def query_agent(question: str) -> str:
     """Send a question to the agent and return the final message."""
@@ -199,21 +242,24 @@ def query_agent(question: str) -> str:
         return getattr(last_message, "content", str(last_message))
     return "No response received."
 
+
 if __name__ == "__main__":
     print("=" * 55)
-    print("   Türkçe E-Fatura Analiz Agent'ı")
+    print("   Türkçe Fatura ve Rapor Analiz Agent'ı")
     print("=" * 55)
 
     demo_questions = [
-       # 1. Saf hesaplama soruları
+        # Exact invoice totals (SQLite)
+        "Boğaziçi Lojistik firmasının eylül ayındaki faturalarının toplam tutarı nedir?",
+
+        # Fact inside a report (RAG)
+        "Çınar Medya ağustos performans raporuna göre kaç kullanıcıya ulaşılmış?",
+
+        # Summary (RAG + full document)
+        "Anadolu Yazılım eylül performans raporunu kısaca özetle.",
+
+        # Tax calculation tools
         "Net tutarı 10.000 TL olan bir faturanın %20 KDV'li toplamı ne olur?",
-        "Bir serbest meslek ödemesinde brüt tutar 25.000 TL ise stopaj kesintisi ve net ödeme ne kadar?",
-
-        # 2. PDF okuma (gerçek dosya olmadığı için beklenen hata mesajı döner)
-        "data/sample_invoices/fatura_03_FTR-2024-00303.pdf dosyasını oku ve fatura özetini çıkar.",
-
-        # 3. Karma soru
-        "Matrahı 5.000 TL olan bir faturada %10 KDV uygulanırsa toplam ne olur? Ayrıca bu aynı zamanda serbest meslek ödemesi ise %20 stopaj uygulansaydı net ödeme ne olurdu?",
     ]
 
     for i, question in enumerate(demo_questions, 1):

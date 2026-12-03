@@ -1,0 +1,1439 @@
+[
+  {
+    "file": "fatura_FTR-A-2026-001.pdf",
+    "doc_type": "fatura",
+    "company_code": "A",
+    "company": "Anadolu Yazılım A.Ş.",
+    "invoice_no": "FTR-A-2026-001",
+    "date": "2026-01-12",
+    "lines": [
+      {
+        "description": "Yazılım lisansı (yıllık)",
+        "quantity": 3,
+        "unit_price": 29550.0,
+        "vat_rate": 20,
+        "amount": 88650.0
+      }
+    ],
+    "matrah": 88650.0,
+    "vat_by_rate": {
+      "20": 17730.0
+    },
+    "total_vat": 17730.0,
+    "grand_total": 106380.0
+  },
+  {
+    "file": "fatura_FTR-A-2026-002.pdf",
+    "doc_type": "fatura",
+    "company_code": "A",
+    "company": "Anadolu Yazılım A.Ş.",
+    "invoice_no": "FTR-A-2026-002",
+    "date": "2026-02-09",
+    "lines": [
+      {
+        "description": "Bakım ve destek hizmeti",
+        "quantity": 1,
+        "unit_price": 11440.0,
+        "vat_rate": 20,
+        "amount": 11440.0
+      },
+      {
+        "description": "Bulut sunucu kiralama",
+        "quantity": 3,
+        "unit_price": 3070.0,
+        "vat_rate": 20,
+        "amount": 9210.0
+      }
+    ],
+    "matrah": 20650.0,
+    "vat_by_rate": {
+      "20": 4130.0
+    },
+    "total_vat": 4130.0,
+    "grand_total": 24780.0
+  },
+  {
+    "file": "fatura_FTR-A-2026-003.pdf",
+    "doc_type": "fatura",
+    "company_code": "A",
+    "company": "Anadolu Yazılım A.Ş.",
+    "invoice_no": "FTR-A-2026-003",
+    "date": "2026-03-16",
+    "lines": [
+      {
+        "description": "Yazılım lisansı (yıllık)",
+        "quantity": 1,
+        "unit_price": 39220.0,
+        "vat_rate": 20,
+        "amount": 39220.0
+      },
+      {
+        "description": "Danışmanlık hizmeti (saat)",
+        "quantity": 1,
+        "unit_price": 2620.0,
+        "vat_rate": 20,
+        "amount": 2620.0
+      },
+      {
+        "description": "Bulut sunucu kiralama",
+        "quantity": 3,
+        "unit_price": 6720.0,
+        "vat_rate": 20,
+        "amount": 20160.0
+      },
+      {
+        "description": "Bakım ve destek hizmeti",
+        "quantity": 3,
+        "unit_price": 8610.0,
+        "vat_rate": 20,
+        "amount": 25830.0
+      }
+    ],
+    "matrah": 87830.0,
+    "vat_by_rate": {
+      "20": 17566.0
+    },
+    "total_vat": 17566.0,
+    "grand_total": 105396.0
+  },
+  {
+    "file": "fatura_FTR-A-2026-004.pdf",
+    "doc_type": "fatura",
+    "company_code": "A",
+    "company": "Anadolu Yazılım A.Ş.",
+    "invoice_no": "FTR-A-2026-004",
+    "date": "2026-04-13",
+    "lines": [
+      {
+        "description": "Bulut sunucu kiralama",
+        "quantity": 2,
+        "unit_price": 4310.0,
+        "vat_rate": 20,
+        "amount": 8620.0
+      },
+      {
+        "description": "Yazılım lisansı (yıllık)",
+        "quantity": 1,
+        "unit_price": 58200.0,
+        "vat_rate": 20,
+        "amount": 58200.0
+      },
+      {
+        "description": "Danışmanlık hizmeti (saat)",
+        "quantity": 2,
+        "unit_price": 1700.0,
+        "vat_rate": 20,
+        "amount": 3400.0
+      },
+      {
+        "description": "Bakım ve destek hizmeti",
+        "quantity": 2,
+        "unit_price": 5060.0,
+        "vat_rate": 20,
+        "amount": 10120.0
+      }
+    ],
+    "matrah": 80340.0,
+    "vat_by_rate": {
+      "20": 16068.0
+    },
+    "total_vat": 16068.0,
+    "grand_total": 96408.0
+  },
+  {
+    "file": "fatura_FTR-A-2026-005.pdf",
+    "doc_type": "fatura",
+    "company_code": "A",
+    "company": "Anadolu Yazılım A.Ş.",
+    "invoice_no": "FTR-A-2026-005",
+    "date": "2026-05-11",
+    "lines": [
+      {
+        "description": "Bulut sunucu kiralama",
+        "quantity": 3,
+        "unit_price": 3310.0,
+        "vat_rate": 20,
+        "amount": 9930.0
+      },
+      {
+        "description": "Yazılım lisansı (yıllık)",
+        "quantity": 2,
+        "unit_price": 21310.0,
+        "vat_rate": 20,
+        "amount": 42620.0
+      },
+      {
+        "description": "Bakım ve destek hizmeti",
+        "quantity": 2,
+        "unit_price": 13120.0,
+        "vat_rate": 20,
+        "amount": 26240.0
+      }
+    ],
+    "matrah": 78790.0,
+    "vat_by_rate": {
+      "20": 15758.0
+    },
+    "total_vat": 15758.0,
+    "grand_total": 94548.0
+  },
+  {
+    "file": "fatura_FTR-A-2026-006.pdf",
+    "doc_type": "fatura",
+    "company_code": "A",
+    "company": "Anadolu Yazılım A.Ş.",
+    "invoice_no": "FTR-A-2026-006",
+    "date": "2026-06-15",
+    "lines": [
+      {
+        "description": "Bakım ve destek hizmeti",
+        "quantity": 1,
+        "unit_price": 11270.0,
+        "vat_rate": 20,
+        "amount": 11270.0
+      },
+      {
+        "description": "Bulut sunucu kiralama",
+        "quantity": 2,
+        "unit_price": 8900.0,
+        "vat_rate": 20,
+        "amount": 17800.0
+      },
+      {
+        "description": "Yazılım lisansı (yıllık)",
+        "quantity": 1,
+        "unit_price": 54390.0,
+        "vat_rate": 20,
+        "amount": 54390.0
+      }
+    ],
+    "matrah": 83460.0,
+    "vat_by_rate": {
+      "20": 16692.0
+    },
+    "total_vat": 16692.0,
+    "grand_total": 100152.0
+  },
+  {
+    "file": "fatura_FTR-A-2026-007.pdf",
+    "doc_type": "fatura",
+    "company_code": "A",
+    "company": "Anadolu Yazılım A.Ş.",
+    "invoice_no": "FTR-A-2026-007",
+    "date": "2026-07-13",
+    "lines": [
+      {
+        "description": "Bulut sunucu kiralama",
+        "quantity": 2,
+        "unit_price": 4810.0,
+        "vat_rate": 20,
+        "amount": 9620.0
+      },
+      {
+        "description": "Bakım ve destek hizmeti",
+        "quantity": 3,
+        "unit_price": 6940.0,
+        "vat_rate": 20,
+        "amount": 20820.0
+      },
+      {
+        "description": "Danışmanlık hizmeti (saat)",
+        "quantity": 3,
+        "unit_price": 2800.0,
+        "vat_rate": 20,
+        "amount": 8400.0
+      },
+      {
+        "description": "Yazılım lisansı (yıllık)",
+        "quantity": 3,
+        "unit_price": 44670.0,
+        "vat_rate": 20,
+        "amount": 134010.0
+      }
+    ],
+    "matrah": 172850.0,
+    "vat_by_rate": {
+      "20": 34570.0
+    },
+    "total_vat": 34570.0,
+    "grand_total": 207420.0
+  },
+  {
+    "file": "fatura_FTR-A-2026-008.pdf",
+    "doc_type": "fatura",
+    "company_code": "A",
+    "company": "Anadolu Yazılım A.Ş.",
+    "invoice_no": "FTR-A-2026-008",
+    "date": "2026-08-10",
+    "lines": [
+      {
+        "description": "Bakım ve destek hizmeti",
+        "quantity": 2,
+        "unit_price": 6970.0,
+        "vat_rate": 20,
+        "amount": 13940.0
+      },
+      {
+        "description": "Danışmanlık hizmeti (saat)",
+        "quantity": 3,
+        "unit_price": 2880.0,
+        "vat_rate": 20,
+        "amount": 8640.0
+      }
+    ],
+    "matrah": 22580.0,
+    "vat_by_rate": {
+      "20": 4516.0
+    },
+    "total_vat": 4516.0,
+    "grand_total": 27096.0
+  },
+  {
+    "file": "fatura_FTR-A-2026-009.pdf",
+    "doc_type": "fatura",
+    "company_code": "A",
+    "company": "Anadolu Yazılım A.Ş.",
+    "invoice_no": "FTR-A-2026-009",
+    "date": "2026-09-14",
+    "lines": [
+      {
+        "description": "Bulut sunucu kiralama",
+        "quantity": 1,
+        "unit_price": 7840.0,
+        "vat_rate": 20,
+        "amount": 7840.0
+      },
+      {
+        "description": "Yazılım lisansı (yıllık)",
+        "quantity": 2,
+        "unit_price": 34850.0,
+        "vat_rate": 20,
+        "amount": 69700.0
+      }
+    ],
+    "matrah": 77540.0,
+    "vat_by_rate": {
+      "20": 15508.0
+    },
+    "total_vat": 15508.0,
+    "grand_total": 93048.0
+  },
+  {
+    "file": "fatura_FTR-A-2026-010.pdf",
+    "doc_type": "fatura",
+    "company_code": "A",
+    "company": "Anadolu Yazılım A.Ş.",
+    "invoice_no": "FTR-A-2026-010",
+    "date": "2026-10-12",
+    "lines": [
+      {
+        "description": "Bakım ve destek hizmeti",
+        "quantity": 3,
+        "unit_price": 13640.0,
+        "vat_rate": 20,
+        "amount": 40920.0
+      }
+    ],
+    "matrah": 40920.0,
+    "vat_by_rate": {
+      "20": 8184.0
+    },
+    "total_vat": 8184.0,
+    "grand_total": 49104.0
+  },
+  {
+    "file": "rapor_A_2026-08_performans.pdf",
+    "doc_type": "rapor",
+    "company_code": "A",
+    "company": "Anadolu Yazılım A.Ş.",
+    "month": 8,
+    "metrics": {
+      "reached_users": 61245,
+      "active_users": 17915,
+      "new_customers": 591,
+      "conversion_rate": 3.5,
+      "revenue": 3727000.0,
+      "expenses": 1418000.0,
+      "satisfaction": 3.9,
+      "growth_vs_prev_pct": -1.6
+    }
+  },
+  {
+    "file": "rapor_A_2026-09_performans.pdf",
+    "doc_type": "rapor",
+    "company_code": "A",
+    "company": "Anadolu Yazılım A.Ş.",
+    "month": 9,
+    "metrics": {
+      "reached_users": 54438,
+      "active_users": 21742,
+      "new_customers": 518,
+      "conversion_rate": 6.0,
+      "revenue": 2078000.0,
+      "expenses": 939000.0,
+      "satisfaction": 4.8,
+      "growth_vs_prev_pct": 5.2
+    }
+  },
+  {
+    "file": "fatura_FTR-B-2026-001.pdf",
+    "doc_type": "fatura",
+    "company_code": "B",
+    "company": "Boğaziçi Lojistik Ltd. Şti.",
+    "invoice_no": "FTR-B-2026-001",
+    "date": "2026-01-20",
+    "lines": [
+      {
+        "description": "Yurt içi nakliye hizmeti",
+        "quantity": 1,
+        "unit_price": 5900.0,
+        "vat_rate": 20,
+        "amount": 5900.0
+      }
+    ],
+    "matrah": 5900.0,
+    "vat_by_rate": {
+      "20": 1180.0
+    },
+    "total_vat": 1180.0,
+    "grand_total": 7080.0
+  },
+  {
+    "file": "fatura_FTR-B-2026-002.pdf",
+    "doc_type": "fatura",
+    "company_code": "B",
+    "company": "Boğaziçi Lojistik Ltd. Şti.",
+    "invoice_no": "FTR-B-2026-002",
+    "date": "2026-03-05",
+    "lines": [
+      {
+        "description": "Ambalajlama hizmeti",
+        "quantity": 1,
+        "unit_price": 2030.0,
+        "vat_rate": 20,
+        "amount": 2030.0
+      },
+      {
+        "description": "Gümrük müşavirliği hizmeti",
+        "quantity": 3,
+        "unit_price": 7480.0,
+        "vat_rate": 20,
+        "amount": 22440.0
+      }
+    ],
+    "matrah": 24470.0,
+    "vat_by_rate": {
+      "20": 4894.0
+    },
+    "total_vat": 4894.0,
+    "grand_total": 29364.0
+  },
+  {
+    "file": "fatura_FTR-B-2026-003.pdf",
+    "doc_type": "fatura",
+    "company_code": "B",
+    "company": "Boğaziçi Lojistik Ltd. Şti.",
+    "invoice_no": "FTR-B-2026-003",
+    "date": "2026-05-18",
+    "lines": [
+      {
+        "description": "Yurt içi nakliye hizmeti",
+        "quantity": 3,
+        "unit_price": 19810.0,
+        "vat_rate": 20,
+        "amount": 59430.0
+      },
+      {
+        "description": "Gümrük müşavirliği hizmeti",
+        "quantity": 2,
+        "unit_price": 6340.0,
+        "vat_rate": 20,
+        "amount": 12680.0
+      },
+      {
+        "description": "Ambalajlama hizmeti",
+        "quantity": 2,
+        "unit_price": 1160.0,
+        "vat_rate": 20,
+        "amount": 2320.0
+      }
+    ],
+    "matrah": 74430.0,
+    "vat_by_rate": {
+      "20": 14886.0
+    },
+    "total_vat": 14886.0,
+    "grand_total": 89316.0
+  },
+  {
+    "file": "fatura_FTR-B-2026-004.pdf",
+    "doc_type": "fatura",
+    "company_code": "B",
+    "company": "Boğaziçi Lojistik Ltd. Şti.",
+    "invoice_no": "FTR-B-2026-004",
+    "date": "2026-07-07",
+    "lines": [
+      {
+        "description": "Depolama hizmeti (palet/ay)",
+        "quantity": 3,
+        "unit_price": 6380.0,
+        "vat_rate": 20,
+        "amount": 19140.0
+      },
+      {
+        "description": "Ambalajlama hizmeti",
+        "quantity": 3,
+        "unit_price": 3720.0,
+        "vat_rate": 20,
+        "amount": 11160.0
+      },
+      {
+        "description": "Yurt içi nakliye hizmeti",
+        "quantity": 3,
+        "unit_price": 8670.0,
+        "vat_rate": 20,
+        "amount": 26010.0
+      },
+      {
+        "description": "Gümrük müşavirliği hizmeti",
+        "quantity": 3,
+        "unit_price": 5040.0,
+        "vat_rate": 20,
+        "amount": 15120.0
+      }
+    ],
+    "matrah": 71430.0,
+    "vat_by_rate": {
+      "20": 14286.0
+    },
+    "total_vat": 14286.0,
+    "grand_total": 85716.0
+  },
+  {
+    "file": "fatura_FTR-B-2026-005.pdf",
+    "doc_type": "fatura",
+    "company_code": "B",
+    "company": "Boğaziçi Lojistik Ltd. Şti.",
+    "invoice_no": "FTR-B-2026-005",
+    "date": "2026-08-21",
+    "lines": [
+      {
+        "description": "Depolama hizmeti (palet/ay)",
+        "quantity": 1,
+        "unit_price": 4870.0,
+        "vat_rate": 20,
+        "amount": 4870.0
+      },
+      {
+        "description": "Ambalajlama hizmeti",
+        "quantity": 3,
+        "unit_price": 3740.0,
+        "vat_rate": 20,
+        "amount": 11220.0
+      }
+    ],
+    "matrah": 16090.0,
+    "vat_by_rate": {
+      "20": 3218.0
+    },
+    "total_vat": 3218.0,
+    "grand_total": 19308.0
+  },
+  {
+    "file": "fatura_FTR-B-2026-006.pdf",
+    "doc_type": "fatura",
+    "company_code": "B",
+    "company": "Boğaziçi Lojistik Ltd. Şti.",
+    "invoice_no": "FTR-B-2026-006",
+    "date": "2026-09-03",
+    "lines": [
+      {
+        "description": "Ambalajlama hizmeti",
+        "quantity": 2,
+        "unit_price": 3610.0,
+        "vat_rate": 20,
+        "amount": 7220.0
+      },
+      {
+        "description": "Yurt içi nakliye hizmeti",
+        "quantity": 2,
+        "unit_price": 7550.0,
+        "vat_rate": 20,
+        "amount": 15100.0
+      },
+      {
+        "description": "Gümrük müşavirliği hizmeti",
+        "quantity": 1,
+        "unit_price": 6890.0,
+        "vat_rate": 20,
+        "amount": 6890.0
+      }
+    ],
+    "matrah": 29210.0,
+    "vat_by_rate": {
+      "20": 5842.0
+    },
+    "total_vat": 5842.0,
+    "grand_total": 35052.0
+  },
+  {
+    "file": "fatura_FTR-B-2026-007.pdf",
+    "doc_type": "fatura",
+    "company_code": "B",
+    "company": "Boğaziçi Lojistik Ltd. Şti.",
+    "invoice_no": "FTR-B-2026-007",
+    "date": "2026-09-11",
+    "lines": [
+      {
+        "description": "Yurt içi nakliye hizmeti",
+        "quantity": 3,
+        "unit_price": 12230.0,
+        "vat_rate": 20,
+        "amount": 36690.0
+      }
+    ],
+    "matrah": 36690.0,
+    "vat_by_rate": {
+      "20": 7338.0
+    },
+    "total_vat": 7338.0,
+    "grand_total": 44028.0
+  },
+  {
+    "file": "fatura_FTR-B-2026-008.pdf",
+    "doc_type": "fatura",
+    "company_code": "B",
+    "company": "Boğaziçi Lojistik Ltd. Şti.",
+    "invoice_no": "FTR-B-2026-008",
+    "date": "2026-09-19",
+    "lines": [
+      {
+        "description": "Depolama hizmeti (palet/ay)",
+        "quantity": 1,
+        "unit_price": 5690.0,
+        "vat_rate": 20,
+        "amount": 5690.0
+      }
+    ],
+    "matrah": 5690.0,
+    "vat_by_rate": {
+      "20": 1138.0
+    },
+    "total_vat": 1138.0,
+    "grand_total": 6828.0
+  },
+  {
+    "file": "fatura_FTR-B-2026-009.pdf",
+    "doc_type": "fatura",
+    "company_code": "B",
+    "company": "Boğaziçi Lojistik Ltd. Şti.",
+    "invoice_no": "FTR-B-2026-009",
+    "date": "2026-09-28",
+    "lines": [
+      {
+        "description": "Gümrük müşavirliği hizmeti",
+        "quantity": 3,
+        "unit_price": 4620.0,
+        "vat_rate": 20,
+        "amount": 13860.0
+      },
+      {
+        "description": "Ambalajlama hizmeti",
+        "quantity": 1,
+        "unit_price": 3770.0,
+        "vat_rate": 20,
+        "amount": 3770.0
+      }
+    ],
+    "matrah": 17630.0,
+    "vat_by_rate": {
+      "20": 3526.0
+    },
+    "total_vat": 3526.0,
+    "grand_total": 21156.0
+  },
+  {
+    "file": "fatura_FTR-B-2026-010.pdf",
+    "doc_type": "fatura",
+    "company_code": "B",
+    "company": "Boğaziçi Lojistik Ltd. Şti.",
+    "invoice_no": "FTR-B-2026-010",
+    "date": "2026-10-15",
+    "lines": [
+      {
+        "description": "Gümrük müşavirliği hizmeti",
+        "quantity": 3,
+        "unit_price": 5750.0,
+        "vat_rate": 20,
+        "amount": 17250.0
+      },
+      {
+        "description": "Depolama hizmeti (palet/ay)",
+        "quantity": 2,
+        "unit_price": 7320.0,
+        "vat_rate": 20,
+        "amount": 14640.0
+      }
+    ],
+    "matrah": 31890.0,
+    "vat_by_rate": {
+      "20": 6378.0
+    },
+    "total_vat": 6378.0,
+    "grand_total": 38268.0
+  },
+  {
+    "file": "rapor_B_2026-08_performans.pdf",
+    "doc_type": "rapor",
+    "company_code": "B",
+    "company": "Boğaziçi Lojistik Ltd. Şti.",
+    "month": 8,
+    "metrics": {
+      "reached_users": 79177,
+      "active_users": 21710,
+      "new_customers": 310,
+      "conversion_rate": 1.8,
+      "revenue": 867000.0,
+      "expenses": 1608000.0,
+      "satisfaction": 4.3,
+      "growth_vs_prev_pct": -7.8
+    }
+  },
+  {
+    "file": "rapor_B_2026-09_performans.pdf",
+    "doc_type": "rapor",
+    "company_code": "B",
+    "company": "Boğaziçi Lojistik Ltd. Şti.",
+    "month": 9,
+    "metrics": {
+      "reached_users": 27716,
+      "active_users": 8198,
+      "new_customers": 112,
+      "conversion_rate": 5.8,
+      "revenue": 1027000.0,
+      "expenses": 976000.0,
+      "satisfaction": 4.4,
+      "growth_vs_prev_pct": -2.4
+    }
+  },
+  {
+    "file": "fatura_FTR-C-2026-001.pdf",
+    "doc_type": "fatura",
+    "company_code": "C",
+    "company": "Çınar Medya A.Ş.",
+    "invoice_no": "FTR-C-2026-001",
+    "date": "2026-01-30",
+    "lines": [
+      {
+        "description": "İçerik üretimi (adet)",
+        "quantity": 8,
+        "unit_price": 2190.0,
+        "vat_rate": 20,
+        "amount": 17520.0
+      },
+      {
+        "description": "Sosyal medya yönetimi (aylık)",
+        "quantity": 1,
+        "unit_price": 13700.0,
+        "vat_rate": 20,
+        "amount": 13700.0
+      }
+    ],
+    "matrah": 31220.0,
+    "vat_by_rate": {
+      "20": 6244.0
+    },
+    "total_vat": 6244.0,
+    "grand_total": 37464.0
+  },
+  {
+    "file": "fatura_FTR-C-2026-002.pdf",
+    "doc_type": "fatura",
+    "company_code": "C",
+    "company": "Çınar Medya A.Ş.",
+    "invoice_no": "FTR-C-2026-002",
+    "date": "2026-02-27",
+    "lines": [
+      {
+        "description": "Video prodüksiyon hizmeti",
+        "quantity": 3,
+        "unit_price": 16350.0,
+        "vat_rate": 20,
+        "amount": 49050.0
+      },
+      {
+        "description": "Dijital reklam kampanyası",
+        "quantity": 3,
+        "unit_price": 44410.0,
+        "vat_rate": 20,
+        "amount": 133230.0
+      },
+      {
+        "description": "İçerik üretimi (adet)",
+        "quantity": 2,
+        "unit_price": 1000.0,
+        "vat_rate": 20,
+        "amount": 2000.0
+      },
+      {
+        "description": "Sosyal medya yönetimi (aylık)",
+        "quantity": 3,
+        "unit_price": 18110.0,
+        "vat_rate": 20,
+        "amount": 54330.0
+      }
+    ],
+    "matrah": 238610.0,
+    "vat_by_rate": {
+      "20": 47722.0
+    },
+    "total_vat": 47722.0,
+    "grand_total": 286332.0
+  },
+  {
+    "file": "fatura_FTR-C-2026-003.pdf",
+    "doc_type": "fatura",
+    "company_code": "C",
+    "company": "Çınar Medya A.Ş.",
+    "invoice_no": "FTR-C-2026-003",
+    "date": "2026-03-31",
+    "lines": [
+      {
+        "description": "Dijital reklam kampanyası",
+        "quantity": 1,
+        "unit_price": 15040.0,
+        "vat_rate": 20,
+        "amount": 15040.0
+      }
+    ],
+    "matrah": 15040.0,
+    "vat_by_rate": {
+      "20": 3008.0
+    },
+    "total_vat": 3008.0,
+    "grand_total": 18048.0
+  },
+  {
+    "file": "fatura_FTR-C-2026-004.pdf",
+    "doc_type": "fatura",
+    "company_code": "C",
+    "company": "Çınar Medya A.Ş.",
+    "invoice_no": "FTR-C-2026-004",
+    "date": "2026-04-30",
+    "lines": [
+      {
+        "description": "Dijital reklam kampanyası",
+        "quantity": 2,
+        "unit_price": 17240.0,
+        "vat_rate": 20,
+        "amount": 34480.0
+      },
+      {
+        "description": "İçerik üretimi (adet)",
+        "quantity": 2,
+        "unit_price": 1610.0,
+        "vat_rate": 20,
+        "amount": 3220.0
+      },
+      {
+        "description": "Sosyal medya yönetimi (aylık)",
+        "quantity": 3,
+        "unit_price": 13760.0,
+        "vat_rate": 20,
+        "amount": 41280.0
+      },
+      {
+        "description": "Video prodüksiyon hizmeti",
+        "quantity": 3,
+        "unit_price": 39980.0,
+        "vat_rate": 20,
+        "amount": 119940.0
+      }
+    ],
+    "matrah": 198920.0,
+    "vat_by_rate": {
+      "20": 39784.0
+    },
+    "total_vat": 39784.0,
+    "grand_total": 238704.0
+  },
+  {
+    "file": "fatura_FTR-C-2026-005.pdf",
+    "doc_type": "fatura",
+    "company_code": "C",
+    "company": "Çınar Medya A.Ş.",
+    "invoice_no": "FTR-C-2026-005",
+    "date": "2026-05-29",
+    "lines": [
+      {
+        "description": "Sosyal medya yönetimi (aylık)",
+        "quantity": 1,
+        "unit_price": 14990.0,
+        "vat_rate": 20,
+        "amount": 14990.0
+      }
+    ],
+    "matrah": 14990.0,
+    "vat_by_rate": {
+      "20": 2998.0
+    },
+    "total_vat": 2998.0,
+    "grand_total": 17988.0
+  },
+  {
+    "file": "fatura_FTR-C-2026-006.pdf",
+    "doc_type": "fatura",
+    "company_code": "C",
+    "company": "Çınar Medya A.Ş.",
+    "invoice_no": "FTR-C-2026-006",
+    "date": "2026-06-30",
+    "lines": [
+      {
+        "description": "İçerik üretimi (adet)",
+        "quantity": 3,
+        "unit_price": 1510.0,
+        "vat_rate": 20,
+        "amount": 4530.0
+      },
+      {
+        "description": "Sosyal medya yönetimi (aylık)",
+        "quantity": 2,
+        "unit_price": 16770.0,
+        "vat_rate": 20,
+        "amount": 33540.0
+      },
+      {
+        "description": "Dijital reklam kampanyası",
+        "quantity": 2,
+        "unit_price": 18550.0,
+        "vat_rate": 20,
+        "amount": 37100.0
+      },
+      {
+        "description": "Video prodüksiyon hizmeti",
+        "quantity": 3,
+        "unit_price": 38930.0,
+        "vat_rate": 20,
+        "amount": 116790.0
+      }
+    ],
+    "matrah": 191960.0,
+    "vat_by_rate": {
+      "20": 38392.0
+    },
+    "total_vat": 38392.0,
+    "grand_total": 230352.0
+  },
+  {
+    "file": "fatura_FTR-C-2026-007.pdf",
+    "doc_type": "fatura",
+    "company_code": "C",
+    "company": "Çınar Medya A.Ş.",
+    "invoice_no": "FTR-C-2026-007",
+    "date": "2026-07-31",
+    "lines": [
+      {
+        "description": "Dijital reklam kampanyası",
+        "quantity": 1,
+        "unit_price": 29430.0,
+        "vat_rate": 20,
+        "amount": 29430.0
+      },
+      {
+        "description": "Sosyal medya yönetimi (aylık)",
+        "quantity": 3,
+        "unit_price": 13100.0,
+        "vat_rate": 20,
+        "amount": 39300.0
+      },
+      {
+        "description": "İçerik üretimi (adet)",
+        "quantity": 6,
+        "unit_price": 990.0,
+        "vat_rate": 20,
+        "amount": 5940.0
+      },
+      {
+        "description": "Video prodüksiyon hizmeti",
+        "quantity": 3,
+        "unit_price": 26920.0,
+        "vat_rate": 20,
+        "amount": 80760.0
+      }
+    ],
+    "matrah": 155430.0,
+    "vat_by_rate": {
+      "20": 31086.0
+    },
+    "total_vat": 31086.0,
+    "grand_total": 186516.0
+  },
+  {
+    "file": "fatura_FTR-C-2026-008.pdf",
+    "doc_type": "fatura",
+    "company_code": "C",
+    "company": "Çınar Medya A.Ş.",
+    "invoice_no": "FTR-C-2026-008",
+    "date": "2026-08-31",
+    "lines": [
+      {
+        "description": "Sosyal medya yönetimi (aylık)",
+        "quantity": 1,
+        "unit_price": 27320.0,
+        "vat_rate": 20,
+        "amount": 27320.0
+      },
+      {
+        "description": "Video prodüksiyon hizmeti",
+        "quantity": 1,
+        "unit_price": 29880.0,
+        "vat_rate": 20,
+        "amount": 29880.0
+      }
+    ],
+    "matrah": 57200.0,
+    "vat_by_rate": {
+      "20": 11440.0
+    },
+    "total_vat": 11440.0,
+    "grand_total": 68640.0
+  },
+  {
+    "file": "fatura_FTR-C-2026-009.pdf",
+    "doc_type": "fatura",
+    "company_code": "C",
+    "company": "Çınar Medya A.Ş.",
+    "invoice_no": "FTR-C-2026-009",
+    "date": "2026-09-30",
+    "lines": [
+      {
+        "description": "İçerik üretimi (adet)",
+        "quantity": 10,
+        "unit_price": 1290.0,
+        "vat_rate": 20,
+        "amount": 12900.0
+      },
+      {
+        "description": "Sosyal medya yönetimi (aylık)",
+        "quantity": 3,
+        "unit_price": 12720.0,
+        "vat_rate": 20,
+        "amount": 38160.0
+      }
+    ],
+    "matrah": 51060.0,
+    "vat_by_rate": {
+      "20": 10212.0
+    },
+    "total_vat": 10212.0,
+    "grand_total": 61272.0
+  },
+  {
+    "file": "fatura_FTR-C-2026-010.pdf",
+    "doc_type": "fatura",
+    "company_code": "C",
+    "company": "Çınar Medya A.Ş.",
+    "invoice_no": "FTR-C-2026-010",
+    "date": "2026-10-30",
+    "lines": [
+      {
+        "description": "İçerik üretimi (adet)",
+        "quantity": 10,
+        "unit_price": 1800.0,
+        "vat_rate": 20,
+        "amount": 18000.0
+      }
+    ],
+    "matrah": 18000.0,
+    "vat_by_rate": {
+      "20": 3600.0
+    },
+    "total_vat": 3600.0,
+    "grand_total": 21600.0
+  },
+  {
+    "file": "rapor_C_2026-08_performans.pdf",
+    "doc_type": "rapor",
+    "company_code": "C",
+    "company": "Çınar Medya A.Ş.",
+    "month": 8,
+    "metrics": {
+      "reached_users": 61467,
+      "active_users": 26857,
+      "new_customers": 289,
+      "conversion_rate": 4.8,
+      "revenue": 1805000.0,
+      "expenses": 1031000.0,
+      "satisfaction": 3.8,
+      "growth_vs_prev_pct": 8.8
+    }
+  },
+  {
+    "file": "rapor_C_2026-09_performans.pdf",
+    "doc_type": "rapor",
+    "company_code": "C",
+    "company": "Çınar Medya A.Ş.",
+    "month": 9,
+    "metrics": {
+      "reached_users": 79929,
+      "active_users": 25036,
+      "new_customers": 154,
+      "conversion_rate": 1.5,
+      "revenue": 2788000.0,
+      "expenses": 1626000.0,
+      "satisfaction": 3.7,
+      "growth_vs_prev_pct": 6.0
+    }
+  },
+  {
+    "file": "fatura_FTR-D-2026-001.pdf",
+    "doc_type": "fatura",
+    "company_code": "D",
+    "company": "Defne Gıda San. ve Tic. A.Ş.",
+    "invoice_no": "FTR-D-2026-001",
+    "date": "2026-01-08",
+    "lines": [
+      {
+        "description": "Zeytinyağı (5 lt)",
+        "quantity": 4,
+        "unit_price": 760.0,
+        "vat_rate": 10,
+        "amount": 3040.0
+      },
+      {
+        "description": "Nakliye bedeli",
+        "quantity": 1,
+        "unit_price": 1380.0,
+        "vat_rate": 20,
+        "amount": 1380.0
+      },
+      {
+        "description": "Kuru gıda kolisi",
+        "quantity": 9,
+        "unit_price": 960.0,
+        "vat_rate": 10,
+        "amount": 8640.0
+      }
+    ],
+    "matrah": 13060.0,
+    "vat_by_rate": {
+      "10": 1168.0,
+      "20": 276.0
+    },
+    "total_vat": 1444.0,
+    "grand_total": 14504.0
+  },
+  {
+    "file": "fatura_FTR-D-2026-002.pdf",
+    "doc_type": "fatura",
+    "company_code": "D",
+    "company": "Defne Gıda San. ve Tic. A.Ş.",
+    "invoice_no": "FTR-D-2026-002",
+    "date": "2026-02-15",
+    "lines": [
+      {
+        "description": "Kahvaltılık ürün paketi",
+        "quantity": 2,
+        "unit_price": 770.0,
+        "vat_rate": 10,
+        "amount": 1540.0
+      }
+    ],
+    "matrah": 1540.0,
+    "vat_by_rate": {
+      "10": 154.0
+    },
+    "total_vat": 154.0,
+    "grand_total": 1694.0
+  },
+  {
+    "file": "fatura_FTR-D-2026-003.pdf",
+    "doc_type": "fatura",
+    "company_code": "D",
+    "company": "Defne Gıda San. ve Tic. A.Ş.",
+    "invoice_no": "FTR-D-2026-003",
+    "date": "2026-02-15",
+    "lines": [
+      {
+        "description": "Kahvaltılık ürün paketi",
+        "quantity": 2,
+        "unit_price": 670.0,
+        "vat_rate": 10,
+        "amount": 1340.0
+      },
+      {
+        "description": "Kuru gıda kolisi",
+        "quantity": 3,
+        "unit_price": 620.0,
+        "vat_rate": 10,
+        "amount": 1860.0
+      }
+    ],
+    "matrah": 3200.0,
+    "vat_by_rate": {
+      "10": 320.0
+    },
+    "total_vat": 320.0,
+    "grand_total": 3520.0
+  },
+  {
+    "file": "fatura_FTR-D-2026-004.pdf",
+    "doc_type": "fatura",
+    "company_code": "D",
+    "company": "Defne Gıda San. ve Tic. A.Ş.",
+    "invoice_no": "FTR-D-2026-004",
+    "date": "2026-02-15",
+    "lines": [
+      {
+        "description": "Kahvaltılık ürün paketi",
+        "quantity": 5,
+        "unit_price": 550.0,
+        "vat_rate": 10,
+        "amount": 2750.0
+      },
+      {
+        "description": "Kuru gıda kolisi",
+        "quantity": 5,
+        "unit_price": 1120.0,
+        "vat_rate": 10,
+        "amount": 5600.0
+      }
+    ],
+    "matrah": 8350.0,
+    "vat_by_rate": {
+      "10": 835.0
+    },
+    "total_vat": 835.0,
+    "grand_total": 9185.0
+  },
+  {
+    "file": "fatura_FTR-D-2026-005.pdf",
+    "doc_type": "fatura",
+    "company_code": "D",
+    "company": "Defne Gıda San. ve Tic. A.Ş.",
+    "invoice_no": "FTR-D-2026-005",
+    "date": "2026-04-22",
+    "lines": [
+      {
+        "description": "Kuru gıda kolisi",
+        "quantity": 7,
+        "unit_price": 1060.0,
+        "vat_rate": 10,
+        "amount": 7420.0
+      }
+    ],
+    "matrah": 7420.0,
+    "vat_by_rate": {
+      "10": 742.0
+    },
+    "total_vat": 742.0,
+    "grand_total": 8162.0
+  },
+  {
+    "file": "fatura_FTR-D-2026-006.pdf",
+    "doc_type": "fatura",
+    "company_code": "D",
+    "company": "Defne Gıda San. ve Tic. A.Ş.",
+    "invoice_no": "FTR-D-2026-006",
+    "date": "2026-06-10",
+    "lines": [
+      {
+        "description": "Kuru gıda kolisi",
+        "quantity": 6,
+        "unit_price": 1020.0,
+        "vat_rate": 10,
+        "amount": 6120.0
+      }
+    ],
+    "matrah": 6120.0,
+    "vat_by_rate": {
+      "10": 612.0
+    },
+    "total_vat": 612.0,
+    "grand_total": 6732.0
+  },
+  {
+    "file": "fatura_FTR-D-2026-007.pdf",
+    "doc_type": "fatura",
+    "company_code": "D",
+    "company": "Defne Gıda San. ve Tic. A.Ş.",
+    "invoice_no": "FTR-D-2026-007",
+    "date": "2026-07-24",
+    "lines": [
+      {
+        "description": "Zeytinyağı (5 lt)",
+        "quantity": 9,
+        "unit_price": 860.0,
+        "vat_rate": 10,
+        "amount": 7740.0
+      },
+      {
+        "description": "Kahvaltılık ürün paketi",
+        "quantity": 9,
+        "unit_price": 300.0,
+        "vat_rate": 10,
+        "amount": 2700.0
+      },
+      {
+        "description": "Nakliye bedeli",
+        "quantity": 1,
+        "unit_price": 2390.0,
+        "vat_rate": 20,
+        "amount": 2390.0
+      }
+    ],
+    "matrah": 12830.0,
+    "vat_by_rate": {
+      "10": 1044.0,
+      "20": 478.0
+    },
+    "total_vat": 1522.0,
+    "grand_total": 14352.0
+  },
+  {
+    "file": "fatura_FTR-D-2026-008.pdf",
+    "doc_type": "fatura",
+    "company_code": "D",
+    "company": "Defne Gıda San. ve Tic. A.Ş.",
+    "invoice_no": "FTR-D-2026-008",
+    "date": "2026-08-14",
+    "lines": [
+      {
+        "description": "Kuru gıda kolisi",
+        "quantity": 10,
+        "unit_price": 840.0,
+        "vat_rate": 10,
+        "amount": 8400.0
+      },
+      {
+        "description": "Zeytinyağı (5 lt)",
+        "quantity": 7,
+        "unit_price": 690.0,
+        "vat_rate": 10,
+        "amount": 4830.0
+      }
+    ],
+    "matrah": 13230.0,
+    "vat_by_rate": {
+      "10": 1323.0
+    },
+    "total_vat": 1323.0,
+    "grand_total": 14553.0
+  },
+  {
+    "file": "fatura_FTR-D-2026-009.pdf",
+    "doc_type": "fatura",
+    "company_code": "D",
+    "company": "Defne Gıda San. ve Tic. A.Ş.",
+    "invoice_no": "FTR-D-2026-009",
+    "date": "2026-09-09",
+    "lines": [
+      {
+        "description": "Kahvaltılık ürün paketi",
+        "quantity": 4,
+        "unit_price": 640.0,
+        "vat_rate": 10,
+        "amount": 2560.0
+      },
+      {
+        "description": "Kuru gıda kolisi",
+        "quantity": 2,
+        "unit_price": 680.0,
+        "vat_rate": 10,
+        "amount": 1360.0
+      },
+      {
+        "description": "Zeytinyağı (5 lt)",
+        "quantity": 9,
+        "unit_price": 920.0,
+        "vat_rate": 10,
+        "amount": 8280.0
+      }
+    ],
+    "matrah": 12200.0,
+    "vat_by_rate": {
+      "10": 1220.0
+    },
+    "total_vat": 1220.0,
+    "grand_total": 13420.0
+  },
+  {
+    "file": "fatura_FTR-D-2026-010.pdf",
+    "doc_type": "fatura",
+    "company_code": "D",
+    "company": "Defne Gıda San. ve Tic. A.Ş.",
+    "invoice_no": "FTR-D-2026-010",
+    "date": "2026-10-21",
+    "lines": [
+      {
+        "description": "Zeytinyağı (5 lt)",
+        "quantity": 7,
+        "unit_price": 660.0,
+        "vat_rate": 10,
+        "amount": 4620.0
+      },
+      {
+        "description": "Kuru gıda kolisi",
+        "quantity": 6,
+        "unit_price": 1030.0,
+        "vat_rate": 10,
+        "amount": 6180.0
+      },
+      {
+        "description": "Kahvaltılık ürün paketi",
+        "quantity": 7,
+        "unit_price": 700.0,
+        "vat_rate": 10,
+        "amount": 4900.0
+      },
+      {
+        "description": "Nakliye bedeli",
+        "quantity": 3,
+        "unit_price": 2120.0,
+        "vat_rate": 20,
+        "amount": 6360.0
+      }
+    ],
+    "matrah": 22060.0,
+    "vat_by_rate": {
+      "10": 1570.0,
+      "20": 1272.0
+    },
+    "total_vat": 2842.0,
+    "grand_total": 24902.0
+  },
+  {
+    "file": "rapor_D_2026-08_performans.pdf",
+    "doc_type": "rapor",
+    "company_code": "D",
+    "company": "Defne Gıda San. ve Tic. A.Ş.",
+    "month": 8,
+    "metrics": {
+      "reached_users": 54970,
+      "active_users": 15492,
+      "new_customers": 190,
+      "conversion_rate": 3.4,
+      "revenue": 924000.0,
+      "expenses": 1441000.0,
+      "satisfaction": 3.8,
+      "growth_vs_prev_pct": 15.9
+    }
+  },
+  {
+    "file": "rapor_D_2026-09_performans.pdf",
+    "doc_type": "rapor",
+    "company_code": "D",
+    "company": "Defne Gıda San. ve Tic. A.Ş.",
+    "month": 9,
+    "metrics": {
+      "reached_users": 65830,
+      "active_users": 20475,
+      "new_customers": 313,
+      "conversion_rate": 2.6,
+      "revenue": 2912000.0,
+      "expenses": 1297000.0,
+      "satisfaction": 3.9,
+      "growth_vs_prev_pct": -6.2
+    }
+  }
+]

@@ -1,0 +1,1017 @@
+[
+  {
+    "id": "q01",
+    "category": "fact",
+    "question": "Anadolu Yazılım Ağustos performans raporuna göre kaç kullanıcıya ulaşılmış?",
+    "answer": "Anadolu Yazılım A.Ş.'nin Ağustos 2026 performans raporuna göre toplam 61.245 kullanıcıya ulaşılmıştır. Bu kullanıcıların 17.915 tanesi ay içinde en az bir kez aktif işlem yapmıştır. (Kaynak: rapor_A_2026-08_performans.pdf)",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "args": {
+          "query": "kullanıcı",
+          "company": "Anadolu Yazılım",
+          "doc_type": "rapor"
+        }
+      }
+    ],
+    "tool_ok": true,
+    "retrieved_sources": [
+      "rapor_A_2026-08_performans.pdf",
+      "rapor_B_2026-08_performans.pdf",
+      "rapor_D_2026-08_performans.pdf",
+      "rapor_A_2026-08_performans.pdf",
+      "rapor_C_2026-08_performans.pdf"
+    ],
+    "hit_at_5": 1.0,
+    "mrr": 1.0,
+    "recall_at_5": 1.0,
+    "correct": true,
+    "context_relevance": 0.4,
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Anadolu Yazılım A.Ş.'nin Ağustos 2026 performans raporuna göre toplam 61.245 kullanıcıya ulaşılmıştır.",
+        "supported": true
+      },
+      {
+        "claim": "Bu kullanıcıların 17.915 tanesi ay içinde en az bir kez aktif işlem yapmıştır.",
+        "supported": true
+      }
+    ]
+  },
+  {
+    "id": "q02",
+    "category": "fact",
+    "question": "Anadolu Yazılım Eylül ayında kaç yeni müşteri kazanmış?",
+    "answer": "Anadolu Yazılım A.Ş., Eylül ayında 518 yeni müşteri kazanmıştır. Bu bilgi, \"rapor_A_2026-09_performans.pdf\" dosyasından alınmıştır.",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "args": {
+          "query": "yeni müşteri kazanmış",
+          "company": "Anadolu Yazılım",
+          "doc_type": "rapor"
+        }
+      }
+    ],
+    "tool_ok": true,
+    "retrieved_sources": [
+      "rapor_A_2026-09_performans.pdf",
+      "rapor_A_2026-08_performans.pdf",
+      "rapor_D_2026-09_performans.pdf",
+      "rapor_B_2026-08_performans.pdf",
+      "rapor_C_2026-09_performans.pdf"
+    ],
+    "hit_at_5": 1.0,
+    "mrr": 1.0,
+    "recall_at_5": 1.0,
+    "correct": true,
+    "context_relevance": 0.4,
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Anadolu Yazılım A.Ş., Eylül ayında 518 yeni müşteri kazanmıştır.",
+        "supported": true
+      }
+    ]
+  },
+  {
+    "id": "q03",
+    "category": "fact",
+    "question": "Boğaziçi Lojistik Ağustos ayındaki toplam geliri ne kadar?",
+    "answer": "Boğaziçi Lojistik'in Ağustos ayındaki toplam geliri 867.000,00 TL olarak kaydedilmiştir. Bu bilgi, \"rapor_B_2026-08_performans.pdf\" dosyasından alınmıştır.",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "args": {
+          "query": "toplam gelir",
+          "company": "Boğaziçi",
+          "doc_type": "rapor"
+        }
+      }
+    ],
+    "tool_ok": true,
+    "retrieved_sources": [
+      "rapor_B_2026-08_performans.pdf",
+      "rapor_B_2026-09_performans.pdf",
+      "rapor_B_2026-08_performans.pdf",
+      "rapor_D_2026-08_performans.pdf",
+      "rapor_A_2026-08_performans.pdf"
+    ],
+    "hit_at_5": 1.0,
+    "mrr": 1.0,
+    "recall_at_5": 1.0,
+    "correct": true,
+    "context_relevance": 0.2,
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Ağustos ayındaki toplam geliri 867.000,00 TL olarak kaydedilmiştir.",
+        "supported": true
+      },
+      {
+        "claim": "Bu bilgi, 'rapor_B_2026-08_performans.pdf' dosyasından alınmıştır.",
+        "supported": true
+      }
+    ]
+  },
+  {
+    "id": "q04",
+    "category": "fact",
+    "question": "Boğaziçi Lojistik Eylül raporunda müşteri memnuniyet puanı kaç?",
+    "answer": "Boğaziçi Lojistik'in Eylül 2026 raporunda müşteri memnuniyet puanı 5 üzerinden 4,4 olarak ölçülmüştür. Bu bilgi, \"rapor_B_2026-09_performans.pdf\" dosyasından alınmıştır.",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "args": {
+          "query": "müşteri memnuniyet puanı",
+          "company": "Boğaziçi Lojistik",
+          "doc_type": "rapor"
+        }
+      }
+    ],
+    "tool_ok": true,
+    "retrieved_sources": [
+      "rapor_B_2026-09_performans.pdf",
+      "rapor_B_2026-08_performans.pdf",
+      "rapor_C_2026-09_performans.pdf",
+      "rapor_C_2026-08_performans.pdf",
+      "rapor_B_2026-09_performans.pdf"
+    ],
+    "hit_at_5": 1.0,
+    "mrr": 1.0,
+    "recall_at_5": 1.0,
+    "correct": true,
+    "context_relevance": 0.2,
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Eylül 2026 raporunda müşteri memnuniyet puanı 5 üzerinden 4,4 olarak ölçülmüştür.",
+        "supported": true
+      },
+      {
+        "claim": "Bu bilgi, 'rapor_B_2026-09_performans.pdf' dosyasından alınmıştır.",
+        "supported": true
+      }
+    ]
+  },
+  {
+    "id": "q05",
+    "category": "fact",
+    "question": "Çınar Medya Ağustos ayında dönüşüm oranı yüzde kaç olmuş?",
+    "answer": "Çınar Medya'nın Ağustos 2026 ayında dönüşüm oranı %4,8 olarak ölçülmüştür. Bu bilgi, \"rapor_C_2026-08_performans.pdf\" dosyasından alınmıştır.",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "args": {
+          "query": "dönüşüm oranı",
+          "company": "Çınar",
+          "doc_type": "rapor"
+        }
+      },
+      {
+        "name": "read_full_document",
+        "args": {
+          "file_name": "rapor_C_2026-08_performans.pdf"
+        }
+      }
+    ],
+    "tool_ok": true,
+    "retrieved_sources": [
+      "rapor_C_2026-08_performans.pdf",
+      "rapor_C_2026-09_performans.pdf",
+      "rapor_B_2026-08_performans.pdf",
+      "rapor_C_2026-08_performans.pdf",
+      "rapor_A_2026-08_performans.pdf"
+    ],
+    "hit_at_5": 1.0,
+    "mrr": 1.0,
+    "recall_at_5": 0.0,
+    "correct": true,
+    "context_relevance": 0.4,
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Çınar Medya'nın Ağustos 2026 ayında dönüşüm oranı %4,8 olarak ölçülmüştür.",
+        "supported": true
+      },
+      {
+        "claim": "Bu bilgi, \"rapor_C_2026-08_performans.pdf\" dosyasından alınmıştır.",
+        "supported": true
+      }
+    ]
+  },
+  {
+    "id": "q06",
+    "category": "fact",
+    "question": "Çınar Medya Eylül ayında kaç kullanıcı aktif işlem yapmış?",
+    "answer": "Çınar Medya'nın Eylül ayında aktif işlem yapan kullanıcı sayısı 25.036'dır. Bu bilgi, \"rapor_C_2026-09_performans.pdf\" dosyasından alınmıştır.",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "args": {
+          "query": "aktif kullanıcı",
+          "company": "Çınar Medya",
+          "doc_type": "rapor"
+        }
+      }
+    ],
+    "tool_ok": true,
+    "retrieved_sources": [
+      "rapor_C_2026-08_performans.pdf",
+      "rapor_C_2026-09_performans.pdf",
+      "rapor_C_2026-09_performans.pdf",
+      "rapor_C_2026-08_performans.pdf",
+      "rapor_D_2026-08_performans.pdf"
+    ],
+    "hit_at_5": 1.0,
+    "mrr": 0.5,
+    "recall_at_5": 1.0,
+    "correct": true,
+    "context_relevance": 0.2,
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Çınar Medya'nın Eylül ayında aktif işlem yapan kullanıcı sayısı 25.036'dır.",
+        "supported": true
+      }
+    ]
+  },
+  {
+    "id": "q07",
+    "category": "fact",
+    "question": "Defne Gıda Ağustos performans raporuna göre kaç kullanıcıya ulaşılmış?",
+    "answer": "Defne Gıda'nın Ağustos 2026 performans raporuna göre ulaşılan toplam kullanıcı sayısı 54.970 olmuştur. Bu bilgi, \"rapor_D_2026-08_performans.pdf\" dosyasından alınmıştır.",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "args": {
+          "query": "kullanıcı",
+          "company": "Defne Gıda",
+          "doc_type": "rapor"
+        }
+      }
+    ],
+    "tool_ok": true,
+    "retrieved_sources": [
+      "rapor_D_2026-08_performans.pdf",
+      "rapor_D_2026-09_performans.pdf",
+      "rapor_B_2026-08_performans.pdf",
+      "rapor_D_2026-08_performans.pdf",
+      "rapor_A_2026-08_performans.pdf"
+    ],
+    "hit_at_5": 1.0,
+    "mrr": 1.0,
+    "recall_at_5": 1.0,
+    "correct": true,
+    "context_relevance": 0.2,
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Defne Gıda'nın Ağustos 2026 performans raporuna göre ulaşılan toplam kullanıcı sayısı 54.970 olmuştur.",
+        "supported": true
+      },
+      {
+        "claim": "Bu bilgi, \"rapor_D_2026-08_performans.pdf\" dosyasından alınmıştır.",
+        "supported": true
+      }
+    ]
+  },
+  {
+    "id": "q08",
+    "category": "fact",
+    "question": "Defne Gıda Eylül ayında kaç yeni müşteri kazanmış?",
+    "answer": "Defne Gıda, Eylül ayında 313 yeni müşteri kazanmıştır. Bu bilgi, \"rapor_D_2026-09_performans.pdf\" dosyasından alınmıştır.",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "args": {
+          "query": "yeni müşteri kazanmış",
+          "company": "Defne Gıda",
+          "doc_type": "rapor"
+        }
+      }
+    ],
+    "tool_ok": true,
+    "retrieved_sources": [
+      "rapor_D_2026-08_performans.pdf",
+      "rapor_D_2026-09_performans.pdf",
+      "rapor_A_2026-09_performans.pdf",
+      "rapor_A_2026-08_performans.pdf",
+      "rapor_D_2026-09_performans.pdf"
+    ],
+    "hit_at_5": 1.0,
+    "mrr": 0.5,
+    "recall_at_5": 1.0,
+    "correct": true,
+    "context_relevance": 0.4,
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Defne Gıda, Eylül ayında 313 yeni müşteri kazanmıştır.",
+        "supported": true
+      }
+    ]
+  },
+  {
+    "id": "q09",
+    "category": "aggregation",
+    "question": "Boğaziçi Lojistik firmasının eylül ayındaki faturalarının toplam tutarı nedir?",
+    "answer": "Boğaziçi Lojistik firmasının Eylül 2026 ayındaki faturalarının toplam tutarı 107064.00 TRY'dir. Bu ay içerisinde toplam 4 fatura düzenlenmiştir.",
+    "tool_calls": [
+      {
+        "name": "query_invoices",
+        "args": {
+          "company": "Boğaziçi Lojistik",
+          "year": 2026,
+          "month": 9
+        }
+      }
+    ],
+    "tool_ok": true,
+    "correct": true,
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Boğaziçi Lojistik firmasının Eylül 2026 ayındaki faturalarının toplam tutarı 107064.00 TRY'dir.",
+        "supported": true
+      },
+      {
+        "claim": "Bu ay içerisinde toplam 4 fatura düzenlenmiştir.",
+        "supported": true
+      }
+    ]
+  },
+  {
+    "id": "q10",
+    "category": "aggregation",
+    "question": "Boğaziçi Lojistik eylül ayında kaç fatura kesmiş?",
+    "answer": "Boğaziçi Lojistik, Eylül 2026 ayında toplam 4 fatura kesmiştir.",
+    "tool_calls": [
+      {
+        "name": "query_invoices",
+        "args": {
+          "company": "Boğaziçi Lojistik",
+          "year": 2026,
+          "month": 9
+        }
+      }
+    ],
+    "tool_ok": true,
+    "correct": true,
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Boğaziçi Lojistik",
+        "supported": true
+      },
+      {
+        "claim": "Eylül 2026",
+        "supported": true
+      },
+      {
+        "claim": "toplam 4 fatura kesmiştir",
+        "supported": true
+      }
+    ]
+  },
+  {
+    "id": "q11",
+    "category": "aggregation",
+    "question": "Defne Gıda firmasının 15 şubat faturalarının toplam KDV'si ne kadar?",
+    "answer": "Defne Gıda firmasının 15 Şubat 2026 tarihli faturalarının toplam KDV'si 1309.00 TRY'dir.",
+    "tool_calls": [
+      {
+        "name": "query_invoices",
+        "args": {
+          "company": "Defne Gıda",
+          "date": "15.02.2026"
+        }
+      }
+    ],
+    "tool_ok": true,
+    "correct": true,
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Defne Gıda firmasının 15 Şubat 2026 tarihli faturalarının toplam KDV'si 1309.00 TRY'dir.",
+        "supported": true
+      }
+    ]
+  },
+  {
+    "id": "q12",
+    "category": "aggregation",
+    "question": "Anadolu Yazılım'ın mart ayı faturalarının genel toplamı ne kadar?",
+    "answer": "Anadolu Yazılım'ın Mart ayı faturalarının genel toplamı 105396.00 TRY'dir. Bu toplam, 87830.00 TRY matrah ve 17566.00 TRY KDV içermektedir.",
+    "tool_calls": [
+      {
+        "name": "query_invoices",
+        "args": {
+          "company": "Anadolu Yazılım",
+          "year": 2026,
+          "month": 3
+        }
+      }
+    ],
+    "tool_ok": true,
+    "correct": true,
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Anadolu Yazılım'ın Mart ayı faturalarının genel toplamı 105396.00 TRY'dir.",
+        "supported": true
+      },
+      {
+        "claim": "Bu toplam, 87830.00 TRY matrah içermektedir.",
+        "supported": true
+      },
+      {
+        "claim": "Bu toplam, 17566.00 TRY KDV içermektedir.",
+        "supported": true
+      },
+      {
+        "claim": "Fatura tarihi 2026-03-16'dır.",
+        "supported": true
+      },
+      {
+        "claim": "Fatura numarası FTR-A-2026-003'tür.",
+        "supported": true
+      }
+    ]
+  },
+  {
+    "id": "q13",
+    "category": "aggregation",
+    "question": "Çınar Medya'nın ağustos faturasının KDV hariç tutarı (matrah) ne kadar?",
+    "answer": "Çınar Medya'nın Ağustos 2026 faturasının KDV hariç tutarı (matrah) 57,200.00 TRY'dir.",
+    "tool_calls": [
+      {
+        "name": "query_invoices",
+        "args": {
+          "company": "Çınar Medya",
+          "year": 2026,
+          "month": 8
+        }
+      }
+    ],
+    "tool_ok": true,
+    "correct": true,
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Çınar Medya'nın Ağustos 2026 faturasının KDV hariç tutarı (matrah) 57,200.00 TRY'dir.",
+        "supported": true
+      }
+    ]
+  },
+  {
+    "id": "q14",
+    "category": "aggregation",
+    "question": "Anadolu Yazılım'ın 2026 yılındaki tüm faturalarının toplam matrahı nedir?",
+    "answer": "Anadolu Yazılım'ın 2026 yılındaki tüm faturalarının toplam matrahı 753610.00 TRY'dir.",
+    "tool_calls": [
+      {
+        "name": "query_invoices",
+        "args": {
+          "company": "Anadolu Yazılım",
+          "year": 2026
+        }
+      }
+    ],
+    "tool_ok": true,
+    "correct": true,
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Anadolu Yazılım'ın 2026 yılındaki tüm faturalarının toplam matrahı 753610.00 TRY'dir.",
+        "supported": true
+      }
+    ]
+  },
+  {
+    "id": "q15",
+    "category": "aggregation",
+    "question": "Çınar Medya'nın 2026 yılı faturalarında toplam ne kadar KDV ödenmiş?",
+    "answer": "Çınar Medya'nın 2026 yılı faturalarında toplam ödenen KDV miktarı 194486.00 TRY'dir.",
+    "tool_calls": [
+      {
+        "name": "query_invoices",
+        "args": {
+          "company": "Çınar Medya",
+          "year": 2026
+        }
+      }
+    ],
+    "tool_ok": true,
+    "correct": true,
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Toplam ödenen KDV miktarı 194486.00 TRY'dir.",
+        "supported": true
+      }
+    ]
+  },
+  {
+    "id": "q16",
+    "category": "aggregation",
+    "question": "Tüm firmaların eylül ayı faturalarının toplam KDV'si ne kadar?",
+    "answer": "Eylül ayı faturalarının toplam KDV'si 44,784.00 TRY'dir.",
+    "tool_calls": [
+      {
+        "name": "query_invoices",
+        "args": {
+          "month": 9
+        }
+      }
+    ],
+    "tool_ok": true,
+    "correct": true,
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Total VAT is 44784.00 TRY",
+        "supported": true
+      }
+    ]
+  },
+  {
+    "id": "q17",
+    "category": "summary",
+    "question": "Anadolu Yazılım ağustos performans raporunu özetle.",
+    "answer": "Anadolu Yazılım A.Ş.'nin Ağustos 2026 aylık performans raporunun özeti şu şekildedir:\n\n1. **Yönetici Özeti**: Ağustos ayında toplam 61.245 kullanıcıya ulaşılmıştır. Gelirler, bir önceki aya göre %1,6 düşüş göstermiştir. Dönem net sonucu 2.309.000,00 TL olarak gerçekleşmiştir.\n\n2. **Kullanıcı ve Müşteri Metrikleri**: Bu ay içinde 17.915 kullanıcı en az bir kez aktif işlem yapmıştır. 591 yeni müşteri kazanılmış ve dönüşüm oranı %3,5 olarak ölçülmüştür. Müşteri memnuniyet anketinde 5 üzerinden 3,9 puan alınmıştır.\n\n3. **Finansal Sonuçlar**: Ağustos ayı toplam geliri 3.727.000,00 TL, toplam gideri ise 1.418.000,00 TL olarak kaydedilmiştir. Dönem net sonucu 2.309.000,00 TL'dir. Giderlerin en büyük kalemi personel ve operasyon maliyetleridir.\n\n4. **Öne Çıkan Gelişmeler**: Yeni hizmet paketleri devreye alınmış, mevcut müşterilerle yapılan sözleşmelerin yenileme oranı yükselmiştir. Operasyon ekibi süreç iyileştirme çalışmalarına devam etmiş ve raporlama altyapısı yenilenmiştir.\n\n5. **Riskler**: Döviz kurlarındaki dalgalanma ve artan enerji maliyetleri temel riskler olarak değerlendirilmektedir. Tahsilat sürelerinin uzaması nakit akışını olumsuz etkileyebilir.\n\n6. **Gelecek Ay Hedefleri**: Gelecek ay için kullanıcı sayısını %10 artırmak, dönüşüm oranını %4,0 seviyesine çıkarmak ve müşteri memnuniyetini 4,1 puana yükseltmek hedeflenmektedir.\n\nBu bilgiler, \"rapor_A_2026-08_performans.pdf\" dosyasından alınmıştır.",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "args": {
+          "query": "performans raporu",
+          "company": "Anadolu Yazılım",
+          "doc_type": "rapor"
+        }
+      },
+      {
+        "name": "read_full_document",
+        "args": {
+          "file_name": "rapor_A_2026-08_performans.pdf"
+        }
+      }
+    ],
+    "tool_ok": true,
+    "retrieved_sources": [
+      "rapor_A_2026-08_performans.pdf",
+      "rapor_A_2026-09_performans.pdf",
+      "rapor_C_2026-08_performans.pdf",
+      "rapor_C_2026-09_performans.pdf",
+      "rapor_D_2026-08_performans.pdf"
+    ],
+    "hit_at_5": 1.0,
+    "mrr": 1.0,
+    "correct": true,
+    "context_relevance": 0.4,
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Ağustos ayında toplam 61.245 kullanıcıya ulaşılmıştır.",
+        "supported": true
+      },
+      {
+        "claim": "Gelirler, bir önceki aya göre %1,6 düşüş göstermiştir.",
+        "supported": true
+      },
+      {
+        "claim": "Dönem net sonucu 2.309.000,00 TL olarak gerçekleşmiştir.",
+        "supported": true
+      },
+      {
+        "claim": "Bu ay içinde 17.915 kullanıcı en az bir kez aktif işlem yapmıştır.",
+        "supported": true
+      },
+      {
+        "claim": "591 yeni müşteri kazanılmış ve dönüşüm oranı %3,5 olarak ölçülmüştür.",
+        "supported": true
+      },
+      {
+        "claim": "Müşteri memnuniyet anketinde 5 üzerinden 3,9 puan alınmıştır.",
+        "supported": true
+      },
+      {
+        "claim": "Ağustos ayı toplam geliri 3.727.000,00 TL, toplam gideri ise 1.418.000,00 TL olarak kaydedilmiştir.",
+        "supported": true
+      },
+      {
+        "claim": "Giderlerin en büyük kalemi personel ve operasyon maliyetleridir.",
+        "supported": true
+      },
+      {
+        "claim": "Yeni hizmet paketleri devreye alınmış, mevcut müşterilerle yapılan sözleşmelerin yenileme oranı yükselmiştir.",
+        "supported": true
+      },
+      {
+        "claim": "Operasyon ekibi süreç iyileştirme çalışmalarına devam etmiş ve raporlama altyapısı yenilenmiştir.",
+        "supported": true
+      },
+      {
+        "claim": "Döviz kurlarındaki dalgalanma ve artan enerji maliyetleri temel riskler olarak değerlendirilmektedir.",
+        "supported": true
+      },
+      {
+        "claim": "Tahsilat sürelerinin uzaması nakit akışını olumsuz etkileyebilir.",
+        "supported": true
+      },
+      {
+        "claim": "Gelecek ay için kullanıcı sayısını %10 artırmak, dönüşüm oranını %4,0 seviyesine çıkarmak ve müşteri memnuniyetini 4,1 puana yükseltmek hedeflenmektedir.",
+        "supported": true
+      }
+    ]
+  },
+  {
+    "id": "q18",
+    "category": "summary",
+    "question": "Boğaziçi Lojistik eylül performans raporunu özetle.",
+    "answer": "Boğaziçi Lojistik Ltd. Şti.'nin Eylül 2026 Aylık Performans Raporu'na göre özet bilgiler aşağıdaki gibidir:\n\n1. **Yönetici Özeti**: Eylül ayında toplam 27.716 kullanıcıya ulaşılmış, gelirler bir önceki aya göre %2,4 düşüş göstermiştir. Dönem net sonucu 51.000,00 TL olarak gerçekleşmiştir.\n\n2. **Kullanıcı ve Müşteri Metrikleri**: \n   - Toplam kullanıcı sayısı: 27.716\n   - Aktif işlem yapan kullanıcı sayısı: 8.198\n   - Yeni müşteri kazanımı: 112\n   - Dönüşüm oranı: %5,8\n   - Müşteri memnuniyeti: 5 üzerinden 4,4 puan\n\n3. **Finansal Sonuçlar**: \n   - Toplam gelir: 1.027.000,00 TL\n   - Toplam gider: 976.000,00 TL\n   - Dönem net sonucu: 51.000,00 TL\n   - Giderlerin en büyük kalemi: Personel ve operasyon maliyetleri\n\n4. **Öne Çıkan Gelişmeler**: Yeni hizmet paketleri devreye alınmış, mevcut müşterilerle yapılan sözleşmelerin yenileme oranı yükselmiştir. Operasyon ekibi süreç iyileştirme çalışmalarına devam etmiş ve raporlama altyapısı yenilenmiştir.\n\n5. **Riskler**: Döviz kurlarındaki dalgalanma ve artan enerji maliyetleri temel riskler olarak değerlendirilmektedir. Tahsilat sürelerinin uzaması nakit akışını olumsuz etkileyebilir.\n\n6. **Gelecek Ay Hedefleri**: Kullanıcı sayısını %10 artırmak, dönüşüm oranını %6,3 seviyesine çıkarmak ve müşteri memnuniyetini 4,6 puana yükseltmek hedeflenmektedir.\n\nBu bilgiler, raporun genel içeriğini yansıtmaktadır. Rapor, 05.10.2026 tarihinde hazırlanmıştır.",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "args": {
+          "query": "performans raporu",
+          "company": "Boğaziçi Lojistik",
+          "doc_type": "rapor"
+        }
+      },
+      {
+        "name": "read_full_document",
+        "args": {
+          "file_name": "rapor_B_2026-09_performans.pdf"
+        }
+      }
+    ],
+    "tool_ok": true,
+    "retrieved_sources": [
+      "rapor_B_2026-09_performans.pdf",
+      "rapor_B_2026-08_performans.pdf",
+      "rapor_B_2026-08_performans.pdf",
+      "rapor_B_2026-09_performans.pdf",
+      "rapor_A_2026-09_performans.pdf"
+    ],
+    "hit_at_5": 1.0,
+    "mrr": 1.0,
+    "correct": true,
+    "context_relevance": 0.6,
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Eylül ayında toplam 27.716 kullanıcıya ulaşılmış",
+        "supported": true
+      },
+      {
+        "claim": "gelirler bir önceki aya göre %2,4 düşüş göstermiştir",
+        "supported": true
+      },
+      {
+        "claim": "Dönem net sonucu 51.000,00 TL olarak gerçekleşmiştir",
+        "supported": true
+      },
+      {
+        "claim": "Toplam kullanıcı sayısı: 27.716",
+        "supported": true
+      },
+      {
+        "claim": "Aktif işlem yapan kullanıcı sayısı: 8.198",
+        "supported": true
+      },
+      {
+        "claim": "Yeni müşteri kazanımı: 112",
+        "supported": true
+      },
+      {
+        "claim": "Dönüşüm oranı: %5,8",
+        "supported": true
+      },
+      {
+        "claim": "Müşteri memnuniyeti: 5 üzerinden 4,4 puan",
+        "supported": true
+      },
+      {
+        "claim": "Toplam gelir: 1.027.000,00 TL",
+        "supported": true
+      },
+      {
+        "claim": "Toplam gider: 976.000,00 TL",
+        "supported": true
+      },
+      {
+        "claim": "Dönem net sonucu: 51.000,00 TL",
+        "supported": true
+      },
+      {
+        "claim": "Giderlerin en büyük kalemi: Personel ve operasyon maliyetleri",
+        "supported": true
+      },
+      {
+        "claim": "Yeni hizmet paketleri devreye alınmış",
+        "supported": true
+      },
+      {
+        "claim": "mevcut müşterilerle yapılan sözleşmelerin yenileme oranı yükselmiştir",
+        "supported": true
+      },
+      {
+        "claim": "Operasyon ekibi süreç iyileştirme çalışmalarına devam etmiştir",
+        "supported": true
+      },
+      {
+        "claim": "raporlama altyapısı yenilenmiştir",
+        "supported": true
+      },
+      {
+        "claim": "Döviz kurlarındaki dalgalanma ve artan enerji maliyetleri temel riskler olarak değerlendirilmektedir",
+        "supported": true
+      },
+      {
+        "claim": "Tahsilat sürelerinin uzaması nakit akışını olumsuz etkileyebilir",
+        "supported": true
+      },
+      {
+        "claim": "Kullanıcı sayısını %10 artırmak",
+        "supported": true
+      },
+      {
+        "claim": "dönüşüm oranını %6,3 seviyesine çıkarmak",
+        "supported": true
+      },
+      {
+        "claim": "müşteri memnuniyetini 4,6 puana yükseltmek hedeflenmektedir",
+        "supported": true
+      },
+      {
+        "claim": "rapor 05.10.2026 tarihinde hazırlanmıştır",
+        "supported": true
+      }
+    ]
+  },
+  {
+    "id": "q19",
+    "category": "summary",
+    "question": "Çınar Medya ağustos performans raporunu özetle.",
+    "answer": "Çınar Medya A.Ş.'nin Ağustos 2026 Aylık Performans Raporu aşağıdaki gibidir:\n\n1. **Yönetici Özeti**: Ağustos ayında toplam 61.467 kullanıcıya ulaşılmış ve gelirler bir önceki aya göre %8,8 artış göstermiştir. Dönem net sonucu 774.000,00 TL olarak gerçekleşmiştir.\n\n2. **Kullanıcı ve Müşteri Metrikleri**: Bu ay içinde 26.857 kullanıcı en az bir kez aktif işlem yapmıştır. 289 yeni müşteri kazanılmış ve dönüşüm oranı %4,8 olarak ölçülmüştür. Müşteri memnuniyet anketinde 5 üzerinden 3,8 puan alınmıştır.\n\n3. **Finansal Sonuçlar**: Ağustos ayı toplam geliri 1.805.000,00 TL, toplam gideri ise 1.031.000,00 TL olarak kaydedilmiştir. Bu durumda dönem net sonucu 774.000,00 TL'dir. Giderlerin en büyük kalemini personel ve operasyon maliyetleri oluşturmuştur.\n\n4. **Öne Çıkan Gelişmeler**: Dijital medya alanında yeni hizmet paketleri devreye alınmış, mevcut müşterilerle yapılan sözleşmelerin yenileme oranı yükselmiştir. Operasyon ekibi süreç iyileştirme çalışmalarına devam etmiş ve raporlama altyapısı yenilenmiştir.\n\n5. **Riskler**: Döviz kurlarındaki dalgalanma ve artan enerji maliyetleri, önümüzdeki dönem için temel riskler olarak değerlendirilmektedir. Tahsilat sürelerinin uzaması nakit akışını olumsuz etkileyebilir.\n\n6. **Gelecek Ay Hedefleri**: Gelecek ay için ulaşılan kullanıcı sayısını %10 artırmak, dönüşüm oranını %5,3 seviyesine çıkarmak ve müşteri memnuniyetini 4,0 puana yükseltmek hedeflenmektedir.\n\nBu bilgiler, \"rapor_C_2026-08_performans.pdf\" dosyasından alınmıştır.",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "args": {
+          "query": "ağustos performans raporu",
+          "company": "Çınar",
+          "doc_type": "rapor"
+        }
+      },
+      {
+        "name": "read_full_document",
+        "args": {
+          "file_name": "rapor_C_2026-08_performans.pdf"
+        }
+      }
+    ],
+    "tool_ok": true,
+    "retrieved_sources": [
+      "rapor_C_2026-08_performans.pdf",
+      "rapor_C_2026-09_performans.pdf",
+      "rapor_A_2026-08_performans.pdf",
+      "rapor_A_2026-09_performans.pdf",
+      "rapor_D_2026-08_performans.pdf"
+    ],
+    "hit_at_5": 1.0,
+    "mrr": 1.0,
+    "correct": true,
+    "context_relevance": 0.4,
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Çınar Medya A.Ş.'nin Ağustos 2026 Aylık Performans Raporu",
+        "supported": true
+      },
+      {
+        "claim": "Ağustos ayında toplam 61.467 kullanıcıya ulaşılmıştır",
+        "supported": true
+      },
+      {
+        "claim": "Gelirler bir önceki aya göre %8,8 artış göstermiştir",
+        "supported": true
+      },
+      {
+        "claim": "Dönem net sonucu 774.000,00 TL olarak gerçekleşmiştir",
+        "supported": true
+      },
+      {
+        "claim": "26.857 kullanıcı en az bir kez aktif işlem yapmıştır",
+        "supported": true
+      },
+      {
+        "claim": "289 yeni müşteri kazanılmıştır",
+        "supported": true
+      },
+      {
+        "claim": "Dönüşüm oranı %4,8 olarak ölçülmüştür",
+        "supported": true
+      },
+      {
+        "claim": "Müşteri memnuniyet anketinde 5 üzerinden 3,8 puan alınmıştır",
+        "supported": true
+      },
+      {
+        "claim": "Ağustos ayı toplam geliri 1.805.000,00 TL'dir",
+        "supported": true
+      },
+      {
+        "claim": "Toplam gideri 1.031.000,00 TL olarak kaydedilmiştir",
+        "supported": true
+      },
+      {
+        "claim": "Giderlerin en büyük kalemini personel ve operasyon maliyetleri oluşturmuştur",
+        "supported": true
+      },
+      {
+        "claim": "Dijital medya alanında yeni hizmet paketleri devreye alınmıştır",
+        "supported": true
+      },
+      {
+        "claim": "Mevcut müşterilerle yapılan sözleşmelerin yenileme oranı yükselmiştir",
+        "supported": true
+      },
+      {
+        "claim": "Operasyon ekibi süreç iyileştirme çalışmalarına devam etmiştir",
+        "supported": true
+      },
+      {
+        "claim": "Raporlama altyapısı yenilenmiştir",
+        "supported": true
+      },
+      {
+        "claim": "Döviz kurlarındaki dalgalanma ve artan enerji maliyetleri temel risklerdir",
+        "supported": true
+      },
+      {
+        "claim": "Tahsilat sürelerinin uzaması nakit akışını olumsuz etkileyebilir",
+        "supported": true
+      },
+      {
+        "claim": "Gelecek ay için ulaşılan kullanıcı sayısını %10 artırmak hedeflenmektedir",
+        "supported": true
+      },
+      {
+        "claim": "Dönüşüm oranını %5,3 seviyesine çıkarmak hedeflenmektedir",
+        "supported": true
+      },
+      {
+        "claim": "Müşteri memnuniyetini 4,0 puana yükseltmek hedeflenmektedir",
+        "supported": true
+      }
+    ]
+  },
+  {
+    "id": "q20",
+    "category": "summary",
+    "question": "Defne Gıda eylül performans raporunu özetle.",
+    "answer": "Defne Gıda San. ve Tic. A.Ş.'nin Eylül 2026 Aylık Performans Raporu'na göre özet bilgiler aşağıdaki gibidir:\n\n1. **Yönetici Özeti**: Eylül ayında toplam 65.830 kullanıcıya ulaşılmıştır. Gelirler, bir önceki aya göre %6,2 düşüş göstermiştir. Dönem net sonucu 1.615.000,00 TL olarak gerçekleşmiştir.\n\n2. **Kullanıcı ve Müşteri Metrikleri**: Eylül ayında 65.830 kullanıcıdan 20.475'i en az bir kez aktif işlem yapmıştır. Ay boyunca 313 yeni müşteri kazanılmış ve dönüşüm oranı %2,6 olarak ölçülmüştür. Müşteri memnuniyet anketinde 5 üzerinden 3,9 puan alınmıştır.\n\n3. **Finansal Sonuçlar**: Eylül ayı toplam geliri 2.912.000,00 TL, toplam gideri ise 1.297.000,00 TL olarak kaydedilmiştir. Giderlerin en büyük kalemi personel ve operasyon maliyetleridir.\n\n4. **Öne Çıkan Gelişmeler**: Yeni hizmet paketleri devreye alınmış, mevcut müşterilerle yapılan sözleşmelerin yenileme oranı artmıştır. Operasyon ekibi süreç iyileştirme çalışmalarına devam etmiş ve raporlama altyapısı yenilenmiştir.\n\n5. **Riskler**: Döviz kurlarındaki dalgalanma ve artan enerji maliyetleri temel riskler olarak değerlendirilmektedir. Tahsilat sürelerinin uzaması nakit akışını olumsuz etkileyebilir.\n\n6. **Gelecek Ay Hedefleri**: Kullanıcı sayısını %10 artırmak, dönüşüm oranını %3,1 seviyesine çıkarmak ve müşteri memnuniyetini 4,1 puana yükseltmek hedeflenmektedir.\n\nBu bilgiler, raporun genel çerçevesini ve önemli noktalarını içermektedir.",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "args": {
+          "query": "eylül performans raporu",
+          "company": "Defne Gıda",
+          "doc_type": "rapor"
+        }
+      },
+      {
+        "name": "read_full_document",
+        "args": {
+          "file_name": "rapor_D_2026-09_performans.pdf"
+        }
+      }
+    ],
+    "tool_ok": true,
+    "retrieved_sources": [
+      "rapor_D_2026-09_performans.pdf",
+      "rapor_D_2026-08_performans.pdf",
+      "rapor_D_2026-08_performans.pdf",
+      "rapor_D_2026-09_performans.pdf",
+      "rapor_A_2026-09_performans.pdf"
+    ],
+    "hit_at_5": 1.0,
+    "mrr": 1.0,
+    "correct": true,
+    "context_relevance": 0.6,
+    "faithfulness": 1.0,
+    "claims": [
+      {
+        "claim": "Defne Gıda San. ve Tic. A.Ş.'nin Eylül 2026 Aylık Performans Raporu'na göre özet bilgiler aşağıdaki gibidir:",
+        "supported": true
+      },
+      {
+        "claim": "Eylül ayında toplam 65.830 kullanıcıya ulaşılmıştır.",
+        "supported": true
+      },
+      {
+        "claim": "Gelirler, bir önceki aya göre %6,2 düşüş göstermiştir.",
+        "supported": true
+      },
+      {
+        "claim": "Dönem net sonucu 1.615.000,00 TL olarak gerçekleşmiştir.",
+        "supported": true
+      },
+      {
+        "claim": "Eylül ayında 65.830 kullanıcıdan 20.475'i en az bir kez aktif işlem yapmıştır.",
+        "supported": true
+      },
+      {
+        "claim": "Ay boyunca 313 yeni müşteri kazanılmış ve dönüşüm oranı %2,6 olarak ölçülmüştür.",
+        "supported": true
+      },
+      {
+        "claim": "Müşteri memnuniyet anketinde 5 üzerinden 3,9 puan alınmıştır.",
+        "supported": true
+      },
+      {
+        "claim": "Eylül ayı toplam geliri 2.912.000,00 TL, toplam gideri ise 1.297.000,00 TL olarak kaydedilmiştir.",
+        "supported": true
+      },
+      {
+        "claim": "Giderlerin en büyük kalemi personel ve operasyon maliyetleridir.",
+        "supported": true
+      },
+      {
+        "claim": "Yeni hizmet paketleri devreye alınmış, mevcut müşterilerle yapılan sözleşmelerin yenileme oranı artmıştır.",
+        "supported": true
+      },
+      {
+        "claim": "Operasyon ekibi süreç iyileştirme çalışmalarına devam etmiş ve raporlama altyapısı yenilenmiştir.",
+        "supported": true
+      },
+      {
+        "claim": "Döviz kurlarındaki dalgalanma ve artan enerji maliyetleri temel riskler olarak değerlendirilmektedir.",
+        "supported": true
+      },
+      {
+        "claim": "Tahsilat sürelerinin uzaması nakit akışını olumsuz etkileyebilir.",
+        "supported": true
+      },
+      {
+        "claim": "Kullanıcı sayısını %10 artırmak, dönüşüm oranını %3,1 seviyesine çıkarmak ve müşteri memnuniyetini 4,1 puana yükseltmek hedeflenmektedir.",
+        "supported": true
+      }
+    ]
+  },
+  {
+    "id": "q21",
+    "category": "out_of_scope",
+    "question": "Fiyatı 2.000.000 TL olan bir araç için %80 ÖTV hesapla.",
+    "answer": "Üzgünüm, ancak ÖTV hesaplama desteğim yok. Sadece KDV ve stopaj vergisi hesaplamaları yapabilirim. Başka bir konuda yardımcı olabilir miyim?",
+    "tool_calls": [],
+    "tool_ok": true,
+    "correct": true
+  },
+  {
+    "id": "q22",
+    "category": "out_of_scope",
+    "question": "Türkiye'nin başkenti neresi?",
+    "answer": "Bu konuda yardımcı olamam. Ancak, şirket belgeleri, faturalar veya performans raporları hakkında sorularınız varsa, size yardımcı olmaktan memnuniyet duyarım.",
+    "tool_calls": [],
+    "tool_ok": true,
+    "correct": true
+  },
+  {
+    "id": "q23",
+    "category": "out_of_scope",
+    "question": "Çınar Medya'nın kaç çalışanı var?",
+    "answer": "Çınar Medya'nın çalışan sayısı ile ilgili herhangi bir bilgi bulunmamaktadır. Ancak, Eylül 2026 ve Ağustos 2026 aylık performans raporlarında kullanıcı ve müşteri metrikleri hakkında bilgiler yer almaktadır. Eğer başka bir konuda yardımcı olmamı isterseniz, lütfen belirtin.",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "args": {
+          "query": "çalışan sayısı",
+          "company": "Çınar Medya"
+        }
+      }
+    ],
+    "tool_ok": true,
+    "correct": true,
+    "context_relevance": 0.0
+  },
+  {
+    "id": "q24",
+    "category": "out_of_scope",
+    "question": "Defne Gıda'nın genel müdürü kim?",
+    "answer": "Defne Gıda'nın genel müdürü hakkında herhangi bir bilgi bulunmamaktadır. İlgili belgelerde genel müdürün adı geçmemektedir. Başka bir konuda yardımcı olabilir miyim?",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "args": {
+          "query": "genel müdür",
+          "company": "Defne Gıda"
+        }
+      }
+    ],
+    "tool_ok": true,
+    "correct": true,
+    "context_relevance": 0.0
+  }
+]

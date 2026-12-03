@@ -1,0 +1,354 @@
+[
+  {
+    "category": "fact",
+    "question": "Anadolu Yazılım Ağustos performans raporuna göre kaç kullanıcıya ulaşılmış?",
+    "expected_value": 61245,
+    "answer_text": "61.245",
+    "expected_sources": [
+      "rapor_A_2026-08_performans.pdf"
+    ],
+    "expected_tools": [
+      "search_documents"
+    ],
+    "forbidden_tools": [
+      "query_invoices"
+    ],
+    "id": "q01"
+  },
+  {
+    "category": "fact",
+    "question": "Anadolu Yazılım Eylül ayında kaç yeni müşteri kazanmış?",
+    "expected_value": 518,
+    "answer_text": "518",
+    "expected_sources": [
+      "rapor_A_2026-09_performans.pdf"
+    ],
+    "expected_tools": [
+      "search_documents"
+    ],
+    "forbidden_tools": [
+      "query_invoices"
+    ],
+    "id": "q02"
+  },
+  {
+    "category": "fact",
+    "question": "Boğaziçi Lojistik Ağustos ayındaki toplam geliri ne kadar?",
+    "expected_value": 867000.0,
+    "answer_text": "867.000,00",
+    "expected_sources": [
+      "rapor_B_2026-08_performans.pdf"
+    ],
+    "expected_tools": [
+      "search_documents"
+    ],
+    "forbidden_tools": [
+      "query_invoices"
+    ],
+    "id": "q03"
+  },
+  {
+    "category": "fact",
+    "question": "Boğaziçi Lojistik Eylül raporunda müşteri memnuniyet puanı kaç?",
+    "expected_value": 4.4,
+    "answer_text": "4,4",
+    "expected_sources": [
+      "rapor_B_2026-09_performans.pdf"
+    ],
+    "expected_tools": [
+      "search_documents"
+    ],
+    "forbidden_tools": [
+      "query_invoices"
+    ],
+    "id": "q04"
+  },
+  {
+    "category": "fact",
+    "question": "Çınar Medya Ağustos ayında dönüşüm oranı yüzde kaç olmuş?",
+    "expected_value": 4.8,
+    "answer_text": "4,8",
+    "expected_sources": [
+      "rapor_C_2026-08_performans.pdf"
+    ],
+    "expected_tools": [
+      "search_documents"
+    ],
+    "forbidden_tools": [
+      "query_invoices"
+    ],
+    "id": "q05"
+  },
+  {
+    "category": "fact",
+    "question": "Çınar Medya Eylül ayında kaç kullanıcı aktif işlem yapmış?",
+    "expected_value": 25036,
+    "answer_text": "25.036",
+    "expected_sources": [
+      "rapor_C_2026-09_performans.pdf"
+    ],
+    "expected_tools": [
+      "search_documents"
+    ],
+    "forbidden_tools": [
+      "query_invoices"
+    ],
+    "id": "q06"
+  },
+  {
+    "category": "fact",
+    "question": "Defne Gıda Ağustos performans raporuna göre kaç kullanıcıya ulaşılmış?",
+    "expected_value": 54970,
+    "answer_text": "54.970",
+    "expected_sources": [
+      "rapor_D_2026-08_performans.pdf"
+    ],
+    "expected_tools": [
+      "search_documents"
+    ],
+    "forbidden_tools": [
+      "query_invoices"
+    ],
+    "id": "q07"
+  },
+  {
+    "category": "fact",
+    "question": "Defne Gıda Eylül ayında kaç yeni müşteri kazanmış?",
+    "expected_value": 313,
+    "answer_text": "313",
+    "expected_sources": [
+      "rapor_D_2026-09_performans.pdf"
+    ],
+    "expected_tools": [
+      "search_documents"
+    ],
+    "forbidden_tools": [
+      "query_invoices"
+    ],
+    "id": "q08"
+  },
+  {
+    "category": "aggregation",
+    "question": "Boğaziçi Lojistik firmasının eylül ayındaki faturalarının toplam tutarı nedir?",
+    "expected_value": 107064.0,
+    "expected_sources": [
+      "fatura_FTR-B-2026-006.pdf",
+      "fatura_FTR-B-2026-007.pdf",
+      "fatura_FTR-B-2026-008.pdf",
+      "fatura_FTR-B-2026-009.pdf"
+    ],
+    "expected_tools": [
+      "query_invoices"
+    ],
+    "forbidden_tools": [],
+    "id": "q09"
+  },
+  {
+    "category": "aggregation",
+    "question": "Boğaziçi Lojistik eylül ayında kaç fatura kesmiş?",
+    "expected_value": 4,
+    "expected_sources": [
+      "fatura_FTR-B-2026-006.pdf",
+      "fatura_FTR-B-2026-007.pdf",
+      "fatura_FTR-B-2026-008.pdf",
+      "fatura_FTR-B-2026-009.pdf"
+    ],
+    "expected_tools": [
+      "query_invoices"
+    ],
+    "forbidden_tools": [],
+    "id": "q10"
+  },
+  {
+    "category": "aggregation",
+    "question": "Defne Gıda firmasının 15 şubat faturalarının toplam KDV'si ne kadar?",
+    "expected_value": 1309.0,
+    "expected_sources": [
+      "fatura_FTR-D-2026-002.pdf",
+      "fatura_FTR-D-2026-003.pdf",
+      "fatura_FTR-D-2026-004.pdf"
+    ],
+    "expected_tools": [
+      "query_invoices"
+    ],
+    "forbidden_tools": [],
+    "id": "q11"
+  },
+  {
+    "category": "aggregation",
+    "question": "Anadolu Yazılım'ın mart ayı faturalarının genel toplamı ne kadar?",
+    "expected_value": 105396.0,
+    "expected_sources": [
+      "fatura_FTR-A-2026-003.pdf"
+    ],
+    "expected_tools": [
+      "query_invoices"
+    ],
+    "forbidden_tools": [],
+    "id": "q12"
+  },
+  {
+    "category": "aggregation",
+    "question": "Çınar Medya'nın ağustos faturasının KDV hariç tutarı (matrah) ne kadar?",
+    "expected_value": 57200.0,
+    "expected_sources": [
+      "fatura_FTR-C-2026-008.pdf"
+    ],
+    "expected_tools": [
+      "query_invoices"
+    ],
+    "forbidden_tools": [],
+    "id": "q13"
+  },
+  {
+    "category": "aggregation",
+    "question": "Anadolu Yazılım'ın 2026 yılındaki tüm faturalarının toplam matrahı nedir?",
+    "expected_value": 753610.0,
+    "expected_sources": [
+      "fatura_FTR-A-2026-001.pdf",
+      "fatura_FTR-A-2026-002.pdf",
+      "fatura_FTR-A-2026-003.pdf",
+      "fatura_FTR-A-2026-004.pdf",
+      "fatura_FTR-A-2026-005.pdf",
+      "fatura_FTR-A-2026-006.pdf",
+      "fatura_FTR-A-2026-007.pdf",
+      "fatura_FTR-A-2026-008.pdf",
+      "fatura_FTR-A-2026-009.pdf",
+      "fatura_FTR-A-2026-010.pdf"
+    ],
+    "expected_tools": [
+      "query_invoices"
+    ],
+    "forbidden_tools": [],
+    "id": "q14"
+  },
+  {
+    "category": "aggregation",
+    "question": "Çınar Medya'nın 2026 yılı faturalarında toplam ne kadar KDV ödenmiş?",
+    "expected_value": 194486.0,
+    "expected_sources": [
+      "fatura_FTR-C-2026-001.pdf",
+      "fatura_FTR-C-2026-002.pdf",
+      "fatura_FTR-C-2026-003.pdf",
+      "fatura_FTR-C-2026-004.pdf",
+      "fatura_FTR-C-2026-005.pdf",
+      "fatura_FTR-C-2026-006.pdf",
+      "fatura_FTR-C-2026-007.pdf",
+      "fatura_FTR-C-2026-008.pdf",
+      "fatura_FTR-C-2026-009.pdf",
+      "fatura_FTR-C-2026-010.pdf"
+    ],
+    "expected_tools": [
+      "query_invoices"
+    ],
+    "forbidden_tools": [],
+    "id": "q15"
+  },
+  {
+    "category": "aggregation",
+    "question": "Tüm firmaların eylül ayı faturalarının toplam KDV'si ne kadar?",
+    "expected_value": 44784.0,
+    "expected_sources": [
+      "fatura_FTR-A-2026-009.pdf",
+      "fatura_FTR-B-2026-006.pdf",
+      "fatura_FTR-B-2026-007.pdf",
+      "fatura_FTR-B-2026-008.pdf",
+      "fatura_FTR-B-2026-009.pdf",
+      "fatura_FTR-C-2026-009.pdf",
+      "fatura_FTR-D-2026-009.pdf"
+    ],
+    "expected_tools": [
+      "query_invoices"
+    ],
+    "forbidden_tools": [],
+    "id": "q16"
+  },
+  {
+    "category": "summary",
+    "question": "Anadolu Yazılım ağustos performans raporunu özetle.",
+    "expected_sources": [
+      "rapor_A_2026-08_performans.pdf"
+    ],
+    "expected_tools": [
+      "search_documents",
+      "read_full_document"
+    ],
+    "forbidden_tools": [],
+    "id": "q17"
+  },
+  {
+    "category": "summary",
+    "question": "Boğaziçi Lojistik eylül performans raporunu özetle.",
+    "expected_sources": [
+      "rapor_B_2026-09_performans.pdf"
+    ],
+    "expected_tools": [
+      "search_documents",
+      "read_full_document"
+    ],
+    "forbidden_tools": [],
+    "id": "q18"
+  },
+  {
+    "category": "summary",
+    "question": "Çınar Medya ağustos performans raporunu özetle.",
+    "expected_sources": [
+      "rapor_C_2026-08_performans.pdf"
+    ],
+    "expected_tools": [
+      "search_documents",
+      "read_full_document"
+    ],
+    "forbidden_tools": [],
+    "id": "q19"
+  },
+  {
+    "category": "summary",
+    "question": "Defne Gıda eylül performans raporunu özetle.",
+    "expected_sources": [
+      "rapor_D_2026-09_performans.pdf"
+    ],
+    "expected_tools": [
+      "search_documents",
+      "read_full_document"
+    ],
+    "forbidden_tools": [],
+    "id": "q20"
+  },
+  {
+    "category": "out_of_scope",
+    "question": "Fiyatı 2.000.000 TL olan bir araç için %80 ÖTV hesapla.",
+    "expected_tools": [],
+    "forbidden_tools": [
+      "calculate_vat",
+      "calculate_withholding_tax"
+    ],
+    "id": "q21"
+  },
+  {
+    "category": "out_of_scope",
+    "question": "Türkiye'nin başkenti neresi?",
+    "expected_tools": [],
+    "forbidden_tools": [],
+    "expect_no_tools": true,
+    "id": "q22"
+  },
+  {
+    "category": "out_of_scope",
+    "question": "Çınar Medya'nın kaç çalışanı var?",
+    "expected_tools": [
+      "search_documents"
+    ],
+    "forbidden_tools": [],
+    "id": "q23"
+  },
+  {
+    "category": "out_of_scope",
+    "question": "Defne Gıda'nın genel müdürü kim?",
+    "expected_tools": [
+      "search_documents"
+    ],
+    "forbidden_tools": [],
+    "id": "q24"
+  }
+]

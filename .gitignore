@@ -141,3 +141,6 @@ logs/
 tmp/
 temp/
 *.tmp
+# Vector database (rebuilt by ingest.py)
+chroma_db/
+invoices.db
